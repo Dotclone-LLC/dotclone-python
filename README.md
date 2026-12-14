@@ -11,7 +11,7 @@ AI voice and chat agents, phone calls, campaigns, text to speech and voice cloni
 pip install dotclone
 ```
 
-Python 3.8 or newer. The only dependency is [httpx](https://www.python-httpx.org/).
+Python 3.10 or newer. The only dependency is [httpx](https://www.python-httpx.org/).
 
 ## Quick start
 
