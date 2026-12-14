@@ -7,9 +7,13 @@ AI voice and chat agents, phone calls, campaigns, text to speech and voice cloni
 
 ## Install
 
+The package is not on PyPI yet. Install the beta from GitHub:
+
 ```sh
-pip install dotclone
+pip install "git+https://github.com/Dotclone-LLC/dotclone-python"
 ```
+
+Once it is published, this will be `pip install dotclone`.
 
 Python 3.10 or newer. The only dependency is [httpx](https://www.python-httpx.org/).
 
