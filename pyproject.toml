@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling>=1.18"]
+build-backend = "hatchling.build"
+
+[project]
+name = "dotclone"
+dynamic = ["version"]
+description = "Official Python library for the Dotclone API: AI voice and chat agents, calls, text to speech and voice cloning."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.8"
+authors = [{ name = "Dotclone", email = "support@dotclone.com" }]
+keywords = ["dotclone", "ai", "voice agent", "text to speech", "voice cloning", "phone calls", "chatbot"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Communications :: Telephony",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Typing :: Typed",
+]
+dependencies = ["httpx>=0.23,<1"]
+
+[project.urls]
+Homepage = "https://dotclone.com"
+Documentation = "https://dotclone.com/pages/api-reference/"
+Repository = "https://github.com/Dotclone-LLC/dotclone-python"
+Changelog = "https://github.com/Dotclone-LLC/dotclone-python/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.hatch.version]
+path = "src/dotclone/_version.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dotclone"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
